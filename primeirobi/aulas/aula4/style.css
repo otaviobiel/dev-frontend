@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.relativo{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    position: relative;
+    left: 40%;
+}
+
+.absoluto{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(0, 110, 255);
+    position: absolute;
+    left: 40%;
+    top: 44%;
+}
+
+.fixo{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(1, 197, 1);
+    position: fixed;
+    left: 88%;
+    bottom: 10%;
+}
+

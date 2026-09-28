@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo css</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        #interno{
+            height: 100px;
+            width: 400px;
+            background-color: darkmagenta;
+            color: white;
+        }
+
+    </style>
+    
+</head>
+<body>
+    <main>
+
+        <!-- Exemplo CSS inline -->
+        <section style="height: 110px; width: 400px; background-color: red;">
+            <h1 style="color: white;">Exemplo inline</h1>
+        </section>
+
+        <!-- Exemplo CSS interno -->
+        <section id="interno">
+            <h1>Exemplo Css interno</h1>
+        </section>
+
+        <section id="externo">
+            <h1>Exemplo CSS externo</h1>
+        </section>
+
+        <button class="btn">Clique Aqui</button>
+    </main>
+</body>
+</html>
